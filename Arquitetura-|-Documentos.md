@@ -10,4 +10,4 @@
 ![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/40f81bb3-e572-4c38-9a41-d9906a28372f)
 
 ## Diagrama de Modelo de Persistência (utilizado DER)
-- Ainda não criado
+- ![Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/13c7808a-fa7d-4fc4-959f-807cb59d0100)
