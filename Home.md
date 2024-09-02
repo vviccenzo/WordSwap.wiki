@@ -17,16 +17,8 @@ Com a diversidade de idiomas entre usuários de plataformas de bate-papo e a cre
 O WordSwap oferece uma plataforma de bate-papo com os seguintes recursos:
 
 - **Tradução Automática de Mensagens:** Utiliza inteligência artificial para traduzir mensagens em tempo real, permitindo comunicação fluida entre diferentes idiomas.
-- **Criptografia de Ponta a Ponta:** Garante a privacidade das conversas, protegendo os dados contra acessos não autorizados.
 - **Interface Intuitiva:** Proporciona uma experiência de usuário simples e direta, facilitando a comunicação.
 - **Integração de Funcionalidades:** Combina tradução e segurança em uma única plataforma para simplificar a experiência do usuário.
-
-## Principais Recursos
-
-- **Tradução Automática em Tempo Real:** IA para tradução instantânea das mensagens.
-- **Criptografia de Ponta a Ponta:** Protege a privacidade das conversas.
-- **Interface Simples e Intuitiva:** Facilita a comunicação com uma interface de fácil uso.
-- **Comunicação Segura e Privada:** Garantia de proteção total das mensagens trocadas.
 
 ## Objetivos do Projeto
 
