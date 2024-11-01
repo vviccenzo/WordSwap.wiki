@@ -39,69 +39,12 @@ Este diagrama detalha a arquitetura completa do sistema **WordSwap**, desde a in
 
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/b41390e0-69bf-4da1-b154-4cf9793d9946)
+![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/498ecca7-30a8-4fa6-8ee6-0b85fdc5526a)
 
 Este diagrama ilustra os casos de uso relacionados ao sistema de **mensagens** e **gerenciamento de amizades**.
 
 ### Atores:
 - **Usuário**: A pessoa que utiliza o sistema para interagir com o chat, enviar mensagens e gerenciar amizades.
-- **Sistema**: O sistema de backend responsável por autenticar o usuário e fornecer as funcionalidades disponíveis.
-
-### Casos de Uso:
-
-1. **Acessar Aplicação**:
-   - O usuário acessa a aplicação, que inclui o processo de login e autenticação.
-
-2. **Fazer Cadastro**:
-   - Caso o usuário não tenha uma conta, ele pode se cadastrar antes de fazer login.
-
-3. **Fazer Login**:
-   - Permite que o usuário entre no sistema após inserir suas credenciais.
-
-4. **Autenticar Usuário**:
-   - O sistema valida as credenciais do usuário para permitir o acesso às funcionalidades.
-
-5. **Acessar Chat de Conversa**:
-   - Após o login, o usuário pode acessar a interface do chat para interagir com outras pessoas.
-
-6. **Enviar Mensagem**:
-   - O usuário pode enviar mensagens para seus contatos.
-
-7. **Enviar Foto**:
-   - O sistema permite o envio de fotos através do chat.
-
-8. **Selecionar Função de IA**:
-   - O usuário pode selecionar funcionalidades de IA (como tradução automática de mensagens, etc.).
-
-9. **Exibir Mensagens**:
-   - As mensagens trocadas são exibidas para o usuário.
-
-10. **Editar Mensagem**:
-    - O usuário pode editar uma mensagem que já foi enviada.
-
-11. **Apagar Mensagem**:
-    - O usuário pode deletar uma mensagem previamente enviada.
-
-### Gerenciamento de Amizades:
-
-12. **Acessar Solicitações de Amizade**:
-    - O usuário pode acessar solicitações de amizade recebidas.
-
-13. **Acessar Aba de Adicionar Amigo**:
-    - O usuário pode acessar uma aba para procurar e adicionar novos amigos.
-
-14. **Enviar Convite de Amizade**:
-    - Permite ao usuário enviar um convite para adicionar uma nova amizade.
-
-15. **Acessar Amizades**:
-    - O usuário pode visualizar suas amizades existentes.
-
-16. **Iniciar Conversa com Amigo**:
-    - O usuário pode iniciar uma conversa com um amigo existente.
-
-17. **Deletar Amizade**:
-    - Permite que o usuário exclua uma amizade existente do sistema.
-
 
 ## Diagrama de Modelo de Persistência (utilizado DER)
 
