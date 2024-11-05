@@ -47,7 +47,8 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de **mensagens** e
 - **Usuário**: A pessoa que utiliza o sistema para interagir com o chat, enviar mensagens e gerenciar amizades.
 
 ## Diagrama de Modelo de Persistência (utilizado DER)
-![conteiner123 drawio](https://github.com/user-attachments/assets/2cfc41ea-f346-4000-a9d3-17e9bfa7739f)
+![conteiner drawio (3)](https://github.com/user-attachments/assets/ba0ad11c-0062-4007-ba6b-89550267b91d)
+
 
 - Usuários (users) têm um perfil (user_profile) e podem ter vários amigos (relação muitos para muitos com outros users).
 - Solicitações de amizade (friendship_requests) envolvem remetente e destinatário, ambos relacionados a users.
