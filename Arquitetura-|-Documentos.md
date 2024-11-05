@@ -18,7 +18,7 @@ A interação principal destacada no diagrama é a utilização da **API da Open
 
 
 ## Visão de Contêineres
-![Visão de Contêineres](https://github.com/user-attachments/assets/75cb9545-3698-4465-862b-20cd5f211aa5)
+![conteiner drawio (2)](https://github.com/user-attachments/assets/29e9fbcb-e09b-4eb6-b68d-cd53bcdfe415)
 
 Este diagrama detalha a arquitetura completa do sistema **WordSwap**, desde a interação do usuário até a comunicação com a API externa e o banco de dados.
 
@@ -29,13 +29,13 @@ Este diagrama detalha a arquitetura completa do sistema **WordSwap**, desde a in
    - Representado pelo **Container React**, este componente fornece a interface gráfica (frontend) que o usuário utiliza para interagir com o sistema. Ele é responsável por capturar as ações do usuário e enviar as requisições para o back-end via **HTTP/JSON**.
 
 3. **API (Back-end)**:
-   - O servidor Tomcat hospeda a API do back-end, que é responsável por processar as requisições recebidas do frontend. A API se comunica com o banco de dados para armazenar e recuperar informações, e também faz chamadas à **API OpenAI** para obter traduções de mensagens. As comunicações com o banco de dados e a API OpenAI são feitas utilizando o formato **JSON/HTTP**.
+   - O servidor Tomcat hospeda a API do back-end, que é responsável por processar as requisições recebidas do frontend. A API se comunica com o banco de dados para armazenar e recuperar informações, e também faz chamadas à **API Gemini** para obter traduções de mensagens. As comunicações com o banco de dados e a API OpenAI são feitas utilizando o formato **JSON/HTTP**.
 
 4. **Banco de Dados (PostgreSQL)**:
    - O sistema utiliza o banco de dados **PostgreSQL** para armazenar e gerenciar dados persistentes, como as mensagens enviadas e as preferências dos usuários. O back-end faz consultas ao banco de dados e retorna os dados conforme necessário para o front-end.
 
-5. **API OpenAI**:
-   - O sistema WordSwap se integra com a **API OpenAI**, que fornece a tradução das mensagens em tempo real. As mensagens enviadas para tradução são processadas e retornadas ao back-end, que as envia de volta para o frontend e, consequentemente, para o usuário.
+5. **API Gemini**:
+   - O sistema WordSwap se integra com a **API Gemini**, que fornece a tradução das mensagens em tempo real. As mensagens enviadas para tradução são processadas e retornadas ao back-end, que as envia de volta para o frontend e, consequentemente, para o usuário.
 
 
 ## Diagrama de Casos de Uso
@@ -47,5 +47,10 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de **mensagens** e
 - **Usuário**: A pessoa que utiliza o sistema para interagir com o chat, enviar mensagens e gerenciar amizades.
 
 ## Diagrama de Modelo de Persistência (utilizado DER)
+![conteiner123 drawio](https://github.com/user-attachments/assets/2cfc41ea-f346-4000-a9d3-17e9bfa7739f)
 
-- ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/5ea04a79-ea01-4bdb-8279-3a2fa3f85793)
+- Usuários (users) têm um perfil (user_profile) e podem ter vários amigos (relação muitos para muitos com outros users).
+- Solicitações de amizade (friendship_requests) envolvem remetente e destinatário, ambos relacionados a users.
+- Conversas (conversation) são associadas a users como iniciador e destinatário, e contêm múltiplas mensagens (message).
+- Mensagens (message) podem ter uma imagem associada (message_images).
+- Configurações de tradução (translation_configuration) podem estar associadas a um usuário ou uma conversa.
