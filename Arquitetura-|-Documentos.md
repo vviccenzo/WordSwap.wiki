@@ -55,3 +55,86 @@ Este diagrama ilustra os casos de uso relacionados ao sistema de **mensagens** e
 - Conversas (conversation) são associadas a users como iniciador e destinatário, e contêm múltiplas mensagens (message).
 - Mensagens (message) podem ter uma imagem associada (message_images).
 - Configurações de tradução (translation_configuration) podem estar associadas a um usuário ou uma conversa.
+
+# Requisitos do Sistema
+
+## Requisitos Funcionais (RF)
+
+- **[RF01] Enviar Mensagem**
+  - **Descrição:** O usuário poderá enviar mensagens para outros usuários.
+  - **Prioridade:** Alta
+
+- **[RF02] Cadastro de Usuário**
+  - **Descrição:** Uma pessoa poderá efetuar o cadastro de seu usuário.
+  - **Prioridade:** Alta
+
+- **[RF03] Login de Usuário**
+  - **Descrição:** O usuário poderá realizar o login na plataforma.
+  - **Prioridade:** Alta
+
+- **[RF04] Deslogar Usuário**
+  - **Descrição:** O usuário poderá deslogar da plataforma.
+  - **Prioridade:** Alta
+
+- **[RF05] Validar Usuário**
+  - **Descrição:** Validar se o usuário e senha estão corretos.
+  - **Prioridade:** Alta
+
+- **[RF06] Editar Mensagem**
+  - **Descrição:** O usuário poderá editar uma mensagem já enviada.
+  - **Prioridade:** Alta
+
+- **[RF07] Editar Dados do Usuário**
+  - **Descrição:** O usuário poderá editar os dados de sua conta.
+  - **Prioridade:** Alta
+
+- **[RF08] Enviar Solicitação de Amizade**
+  - **Descrição:** O usuário poderá enviar uma solicitação de amizade para outro usuário.
+  - **Prioridade:** Média
+
+- **[RF09] Selecionar Tradução**
+  - **Descrição:** O usuário poderá selecionar a tradução para sua mensagem que será enviada.
+  - **Prioridade:** Alta
+
+- **[RF10] Aceitar/Recusar Solicitação de Amizade**
+  - **Descrição:** O usuário poderá aceitar ou recusar um pedido de amizade enviado por outro usuário.
+  - **Prioridade:** Média
+
+## Requisitos Não-Funcionais (RNF)
+
+- **[RNF01] Conexão de Rede**
+  - **Descrição:** O usuário precisa estar conectado na internet.
+  - **Prioridade:** Alta
+
+- **[RNF02] Segurança dos Dados**
+  - **Descrição:** Garantir que as informações dos usuários, como dados pessoais e mensagens, sejam protegidas e mantidas em sigilo.
+  - **Prioridade:** Alta
+
+- **[RNF03] Escalabilidade**
+  - **Descrição:** O sistema deve ser capaz de lidar com muitos usuários e mensagens sem comprometer o desempenho.
+  - **Prioridade:** Alta
+
+- **[RNF04] Disponibilidade**
+  - **Descrição:** Garantir que a aplicação esteja sempre disponível para uso, com o mínimo de tempo de inatividade possível.
+  - **Prioridade:** Alta
+
+- **[RNF05] Desempenho**
+  - **Descrição:** Garantir que a aplicação seja responsiva e tenha um tempo de resposta rápido para proporcionar uma experiência de usuário satisfatória.
+  - **Prioridade:** Alta
+
+- **[RNF06] Usabilidade**
+  - **Descrição:** A interface do usuário deve ser intuitiva e fácil de usar, permitindo que os usuários interajam com a aplicação de forma eficiente.
+  - **Prioridade:** Alta
+
+- **[RNF07] Manutenibilidade**
+  - **Descrição:** O código-fonte da aplicação deve ser bem-organizado e documentado, facilitando futuras atualizações e manutenções.
+  - **Prioridade:** Alta
+
+- **[RNF08] Desfazer Amizade**
+  - **Descrição:** O usuário poderá desfazer a amizade com outro usuário.
+  - **Prioridade:** Média
+
+- **[RNF09] Atualizar Lembrete de Usuário**
+  - **Descrição:** O usuário poderá atualizar um lembrete de usuário.
+  - **Prioridade:** Baixa
+
