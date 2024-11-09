@@ -39,7 +39,7 @@ Este diagrama detalha a arquitetura completa do sistema **WordSwap**, desde a in
 
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/user-attachments/assets/498ecca7-30a8-4fa6-8ee6-0b85fdc5526a)
+![casoslide drawio](https://github.com/user-attachments/assets/9dd13e84-09c1-48ba-8944-5c1f38855fba)
 
 Este diagrama ilustra os casos de uso relacionados ao sistema de **mensagens** e **gerenciamento de amizades**.
 
